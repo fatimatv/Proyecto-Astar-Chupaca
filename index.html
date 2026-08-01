@@ -1,1 +1,20 @@
-<!DOCTYPE html><html><head><meta charset="UTF-8"><title>Mapas A* Chupaca</title><style>body{font-family:Arial;margin:30px;background:#f6f6f6;color:#252525}h1{color:#2f2724}.card{background:white;padding:20px;border-radius:18px;margin:20px 0;box-shadow:0 3px 12px #0002}img{max-width:100%;border-radius:12px}.tag{color:#f59100;font-weight:bold}</style></head><body><h1>Panel de mapas - A* evacuación Chupaca</h1><p>Visualización estática del grafo, rutas y replanificación. El modelo es académico y utiliza una abstracción del mapa urbano.</p><div class="card"><h2>Grafo y riesgo</h2><img src="mapa_grafo_riesgo.png"></div><div class="card"><h2>Rutas seguras</h2><img src="mapa_rutas_seguras.png"></div><div class="card"><h2>Bloqueos y replanificación</h2><img src="mapa_bloqueos_replanificacion.png"></div><div class="card"><h2>Performance</h2><img src="grafico_performance.png"></div></body></html>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mapas A* Chupaca</title>
+  <style>
+    body{font-family:Arial,sans-serif;margin:30px;background:#f6f6f6;color:#252525}main{max-width:1400px;margin:auto}h1{color:#2f2724}.card{background:#fff;padding:20px;border-radius:18px;margin:20px 0;box-shadow:0 3px 12px #0002}img{display:block;width:100%;height:auto;border-radius:12px;background:#eee}.notice{border-left:5px solid #f59100;padding:12px 16px;background:#fff7e8;border-radius:8px}footer{margin:30px 0;color:#666}
+  </style>
+</head>
+<body><main>
+  <h1>Panel de mapas - A* evacuación Chupaca</h1>
+  <p>Visualización del grafo, rutas seguras, replanificación y rendimiento del algoritmo.</p>
+  <p class="notice">Modelo académico basado en una abstracción del mapa urbano. Sus supuestos deben validarse antes de cualquier uso operativo.</p>
+  <section class="card"><h2>Grafo y riesgo</h2><img src="https://drive.google.com/thumbnail?id=1aQi3Fc64_dOwHy11FivX52aBmpdxQOgd&sz=w2400" alt="Grafo de evacuación, refugios, grupos y zonas de riesgo"></section>
+  <section class="card"><h2>Rutas seguras</h2><img src="https://drive.google.com/thumbnail?id=1ux_hUoKRu_Pse5lupHxHS4mq5VsvMfNC&sz=w2400" alt="Rutas seguras seleccionadas mediante A estrella"></section>
+  <section class="card"><h2>Bloqueos y replanificación</h2><img src="https://drive.google.com/thumbnail?id=1E1soSLeQo7ZUh8cAkaS_wnfUKGRnfAI1&sz=w2400" alt="Replanificación de rutas ante bloqueos"></section>
+  <section class="card"><h2>Performance</h2><img src="https://drive.google.com/thumbnail?id=1BrRkkTbzGgjMSr-4ngkuXdTeQ_BdXN74&sz=w2400" alt="Comparación de nodos expandidos por A estrella y Dijkstra"></section>
+  <footer>Proyecto A* — Evacuación peatonal segura en Chupaca, Junín.</footer>
+</main></body></html>
