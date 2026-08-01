@@ -2,6 +2,8 @@
 
 Proyecto académico que aplica el algoritmo A* a la selección de rutas de evacuación en Chupaca, Junín. El repositorio reúne el panel cartográfico, los datos de simulación, los resultados y el paquete completo de entregables.
 
+**Demo publicada:** https://astar-evacuacion-chupaca.vercel.app
+
 ## Demo
 
 Abra `index.html` o `panel_mapas_chupaca.html` para consultar:
